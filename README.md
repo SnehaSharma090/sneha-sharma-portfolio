@@ -1,29 +1,17 @@
-# Welcome to your Lovable project
+# Sneha Sharma — Portfolio
 
-This project was built with [Lovable](https://lovable.dev).
+## Updating content
 
-## Build with Lovable
+Everything shown on the site is in **`src/data/portfolio.ts`**. Edit that file only:
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+| To change | Edit |
+| --- | --- |
+| Links, email, tagline, typed roles | `profile` |
+| Show the phone number | `profile.showPhone = true` |
+| Project repo links | `projects[].github` (currently the GitHub profile) |
+| Project screenshots | `projects[].image` (a URL; a generated preview shows until set) |
+| Certificate links and dates | `certifications[].certificateUrl`, `.date` |
+| Resume | replace `public/resume/Sneha_Sharma_Resume.pdf` |
+| Profile photo | `src/assets/sneha-sharma-portrait.webp.asset.json` and `public/favicon.png` |
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+Contact form messages are saved in the `contact_submissions` table of the project's backend.
