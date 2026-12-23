@@ -12,6 +12,6 @@ Everything shown on the site is in **`src/data/portfolio.ts`**. Edit that file o
 | Project screenshots | `projects[].image` (a URL; a generated preview shows until set) |
 | Certificate links and dates | `certifications[].certificateUrl`, `.date` |
 | Resume | replace `public/resume/Sneha_Sharma_Resume.pdf` |
-| Profile photo | `src/assets/sneha-sharma-portrait.webp.asset.json` and `public/favicon.png` |
+| Profile photo | replace `public/images/sneha-sharma-portrait.webp` (square) and `public/favicon.png` |
 
 Contact form messages are saved in the `contact_submissions` table of the project's backend.

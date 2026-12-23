@@ -57,6 +57,8 @@ export const profile = {
   githubHandle: "SnehaSharma090",
   /** The file lives in public/resume/. Replace the file to update the resume. */
   resumeUrl: "/resume/Sneha_Sharma_Resume.pdf",
+  /** Profile photo, a file in public/images. */
+  photoUrl: "/images/sneha-sharma-portrait.webp",
   resumeSummary:
     "AI and Machine Learning Engineer with hands-on experience in Machine Learning, NLP, Generative AI, LLM applications, RAG-based systems, data preprocessing, model training, and full-stack development using Python, Flask, REST APIs, and Scikit-learn. Built applications for text classification, sentiment analysis, and priority prediction reaching up to 92.3% classification accuracy and 91% priority-prediction accuracy, backed by a strong foundation in Data Structures, DBMS, Operating Systems, and Computer Networks.",
   openTo: "Open to internships, AI/ML and software engineering roles, and research collaborations.",

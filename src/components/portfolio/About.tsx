@@ -1,4 +1,3 @@
-import portrait from "@/assets/sneha-sharma-portrait.webp.asset.json";
 import { about, profile } from "@/data/portfolio";
 
 import { Icon } from "./icons";
@@ -23,7 +22,7 @@ export function About() {
           <div className="relative h-24 w-24 shrink-0">
             <div aria-hidden="true" className="ring-gradient absolute inset-0 rounded-full" />
             <img
-              src={portrait.url}
+              src={profile.photoUrl}
               alt="Sneha Sharma"
               width={96}
               height={96}

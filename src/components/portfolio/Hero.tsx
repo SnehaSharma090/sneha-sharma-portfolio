@@ -1,7 +1,6 @@
 import { ArrowUpRight, Download, Mail, Pause, Play } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import portrait from "@/assets/sneha-sharma-portrait.webp.asset.json";
 import { profile } from "@/data/portfolio";
 
 import { NeuralBackground } from "./Background";
@@ -137,7 +136,7 @@ export function Hero() {
           <div aria-hidden="true" className="ring-gradient animate-spin-slow absolute inset-0 rounded-full" />
           <div className="absolute inset-[6px] overflow-hidden rounded-full bg-background">
             <img
-              src={portrait.url}
+              src={profile.photoUrl}
               alt="Portrait of Sneha Sharma"
               width={720}
               height={720}
