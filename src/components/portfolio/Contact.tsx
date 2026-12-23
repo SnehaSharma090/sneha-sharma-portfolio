@@ -8,7 +8,8 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { navSections, profile } from "@/data/portfolio";
 import { submitContact } from "@/lib/contact.functions";
-import { contactSchema } from "@/lib/contact.schema";
+import { contactSchema, type ContactInput } from "@/lib/contact.schema";
+import { sendContactEmail } from "@/lib/emailjs";
 
 import { GithubIcon, LinkedinIcon } from "./icons";
 import { Reveal, SectionHeading } from "./motion";
@@ -21,7 +22,15 @@ function ContactForm() {
   const [values, setValues] = useState(empty);
   const [errors, setErrors] = useState<Partial<Record<Field, string>>>({});
   const mutation = useMutation({
-    mutationFn: send,
+    // Each message is emailed to Sneha through EmailJS and also kept in the backend
+    // as a backup; it counts as sent when at least one of the two worked.
+    mutationFn: async (vars: { data: ContactInput }) => {
+      // A filled honeypot means a bot: no email goes out.
+      if (vars.data.website) return send(vars);
+      const [saved, emailed] = await Promise.allSettled([send(vars), sendContactEmail(vars.data)]);
+      const stored = saved.status === "fulfilled" && saved.value.ok;
+      return { ok: stored || emailed.status === "fulfilled", emailed: emailed.status === "fulfilled" };
+    },
     onSuccess: (res) => {
       if (res.ok) setValues(empty);
     },

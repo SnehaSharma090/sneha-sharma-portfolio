@@ -33,4 +33,4 @@ use the editor.
 
 - All portfolio content (text, links, projects, skills, certifications) lives in `src/data/portfolio.ts`; components under `src/components/portfolio/` only render it. Why: the owner updates content without touching layout.
 - Single-page site: sections are anchors on `/`, with skill and project filters kept in the URL search. Why: one shareable page.
-- Contact form messages are stored in the `contact_submissions` table through `src/lib/contact.functions.ts` (server-side insert, no public read). Why: no email domain is set up, so nothing is emailed.
+- Contact form messages are emailed from the browser through EmailJS (`src/lib/emailjs.ts`, public keys only) and also stored in the `contact_submissions` table through `src/lib/contact.functions.ts` (server-side insert, no public read). Why: the owner gets an email without a sending domain, and the table is the backup if the email fails.
