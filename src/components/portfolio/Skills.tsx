@@ -35,7 +35,6 @@ export function Skills({
   return (
     <section id="skills" className="mx-auto max-w-7xl px-5 py-20">
       <SectionHeading
-        eyebrow="skills"
         title="Skills & Tech Stack"
         description="Pick a category to focus, or browse everything."
       />

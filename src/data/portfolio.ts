@@ -418,25 +418,59 @@ export const certifications: Certification[] = [
   },
 ];
 
+/**
+ * Leadership and extracurricular highlights.
+ * `tag` is the small label, `meta` the place or year, `points` the details under the summary.
+ */
 export const leadership = [
   {
     icon: "mic",
-    title: "GDSC Technical Session Facilitator",
-    description: "Delivered coding and technical sessions for junior students and supported peer learning.",
+    tag: "Leadership",
+    title: "Technical Session Facilitator, Google Developer Student Clubs",
+    meta: "GDSC · 2023",
+    description:
+      "Planned and delivered coding and technical sessions for junior students as part of the campus developer community.",
+    points: [
+      "Explained programming concepts step by step and helped juniors debug their own code",
+      "Took part in workshops, coding sessions and developer community initiatives",
+      "Supported peer learning by answering questions during and after sessions",
+    ],
   },
-  { icon: "music", title: "1st position", description: "State-level dance competitions." },
+  {
+    icon: "music",
+    tag: "Performing arts",
+    title: "1st Position, State-Level Dance Competitions",
+    meta: "State level",
+    description: "Won first place competing against dancers from across the state.",
+    points: [
+      "Performed on stage in front of judges and large audiences",
+      "Built discipline, consistency and confidence through regular practice",
+    ],
+  },
   {
     icon: "trophy",
-    title: "2nd position",
-    description: "School-level debate competitions, demonstrating strong communication skills.",
+    tag: "Public speaking",
+    title: "2nd Position, School-Level Debate Competitions",
+    meta: "School level",
+    description: "Placed second in debate, arguing a position clearly under time pressure.",
+    points: [
+      "Researched topics and structured arguments and rebuttals",
+      "Strengthened the communication skills used today in presentations and technical writing",
+    ],
   },
   {
     icon: "users",
-    title: "Peer collaboration",
+    tag: "Teamwork",
+    title: "Peer Collaboration in Competitive Learning Environments",
+    meta: "University",
     description:
-      "Collaborated with peers in technical discussions, presentations, and group activities across competitive learning environments.",
+      "Worked with classmates in technical discussions, presentations and group activities across competitive learning environments.",
+    points: [
+      "Shared ideas and divided work within project and study groups",
+      "Presented group work and took feedback from peers and faculty",
+    ],
   },
-] satisfies { icon: IconName; title: string; description: string }[];
+] satisfies { icon: IconName; tag: string; title: string; meta: string; description: string; points: string[] }[];
 
 /** Sections shown in the navigation bar, in order. */
 export const navSections = [

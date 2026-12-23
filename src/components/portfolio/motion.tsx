@@ -104,20 +104,11 @@ export function Counter({
   );
 }
 
-/** Section heading with a small code-style label above it. */
-export function SectionHeading({
-  eyebrow,
-  title,
-  description,
-}: {
-  eyebrow: string;
-  title: string;
-  description?: string;
-}) {
+/** Section heading: one gradient title, with an optional line of text under it. */
+export function SectionHeading({ title, description }: { title: string; description?: string }) {
   return (
     <Reveal className="mb-10 max-w-2xl">
-      <p className="font-mono text-xs uppercase tracking-[0.25em] text-cyan">{`// ${eyebrow}`}</p>
-      <h2 className="mt-3 text-3xl font-bold sm:text-4xl">
+      <h2 className="text-3xl font-bold sm:text-4xl">
         <span className="text-gradient">{title}</span>
       </h2>
       {description ? <p className="mt-3 text-muted-foreground">{description}</p> : null}

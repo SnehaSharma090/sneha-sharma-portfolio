@@ -7,7 +7,7 @@ import { Reveal, SectionHeading } from "./motion";
 export function Education() {
   return (
     <section id="education" className="mx-auto max-w-7xl px-5 py-20">
-      <SectionHeading eyebrow="education" title="Education" />
+      <SectionHeading title="Education" />
       <div className="grid gap-6 lg:grid-cols-[1.4fr_1fr]">
         <ol className="relative space-y-6 border-l border-border pl-8">
           {education.map((e, i) => (
@@ -47,7 +47,7 @@ export function Education() {
 export function Experience() {
   return (
     <section id="experience" className="mx-auto max-w-7xl px-5 py-20">
-      <SectionHeading eyebrow="experience" title="Professional Journey" />
+      <SectionHeading title="Professional Journey" />
       <ol className="relative mx-auto max-w-4xl space-y-6 border-l border-border pl-8">
         {experience.map((e, i) => (
           <li key={e.id} id={e.id} className="relative scroll-mt-28">

@@ -92,7 +92,6 @@ export function Projects({
   return (
     <section id="projects" className="mx-auto max-w-7xl px-5 py-20">
       <SectionHeading
-        eyebrow="projects"
         title="Featured Projects"
         description="Applied AI, NLP, full-stack and CRM work — from research idea to working product."
       />

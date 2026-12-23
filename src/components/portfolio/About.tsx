@@ -7,7 +7,7 @@ import { Counter, Reveal, SectionHeading } from "./motion";
 export function About() {
   return (
     <section id="about" className="mx-auto max-w-7xl px-5 py-20">
-      <SectionHeading eyebrow="about me" title="About Me" description={profile.openTo} />
+      <SectionHeading title="About Me" description={profile.openTo} />
 
       <div className="grid gap-4 md:grid-cols-6">
         <Reveal className="glass hover-glow p-7 md:col-span-4 md:row-span-2">

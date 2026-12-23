@@ -163,7 +163,7 @@ export function Contact() {
 
   return (
     <section id="contact" className="mx-auto max-w-7xl px-5 py-20">
-      <SectionHeading eyebrow="contact" title="Let's Build Something" description={profile.openTo} />
+      <SectionHeading title="Let's Build Something" description={profile.openTo} />
       <div className="grid gap-5 lg:grid-cols-[1fr_1.4fr]">
         <Reveal className="glass p-7">
           <h3 className="text-xl font-semibold">Contact details</h3>

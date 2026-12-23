@@ -8,7 +8,7 @@ import { Reveal, SectionHeading } from "./motion";
 export function Certifications() {
   return (
     <section id="certifications" className="mx-auto max-w-7xl px-5 py-20">
-      <SectionHeading eyebrow="certifications" title="Certifications & Achievements" />
+      <SectionHeading title="Certifications & Achievements" />
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {certifications.map((c, i) => (
           <li key={c.title}>
@@ -53,8 +53,19 @@ export function Certifications() {
                 <Icon name={l.icon} className="h-5 w-5" />
               </span>
               <div className="min-w-0">
-                <h4 className="font-semibold">{l.title}</h4>
-                <p className="mt-1 text-sm text-muted-foreground">{l.description}</p>
+                <p className="font-mono text-xs text-cyan">
+                  {l.tag} · {l.meta}
+                </p>
+                <h4 className="mt-1 font-semibold">{l.title}</h4>
+                <p className="mt-2 text-sm text-muted-foreground">{l.description}</p>
+                <ul className="mt-3 space-y-1.5 text-sm text-muted-foreground">
+                  {l.points.map((p) => (
+                    <li key={p} className="flex gap-2.5">
+                      <span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-violet" />
+                      <span>{p}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </Reveal>
           </li>
@@ -67,7 +78,7 @@ export function Certifications() {
 export function Resume() {
   return (
     <section id="resume" className="mx-auto max-w-7xl px-5 py-20">
-      <SectionHeading eyebrow="resume" title="Resume" />
+      <SectionHeading title="Resume" />
       <div className="grid gap-5 lg:grid-cols-2">
         <Reveal className="glass flex flex-col p-7">
           <h3 className="text-xl font-semibold">Professional summary</h3>
